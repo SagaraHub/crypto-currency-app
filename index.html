@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Cryptocurrency</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-container">
+    <section class="screen">
+      <header class="app-header">
+        <button class="refresh-button" id="refreshButton" type="button">
+          Refresh
+        </button>
+      </header>
+
+      <p class="status-card" id="statusCard">
+        Mengambil data cryptocurrency...
+      </p>
+
+      <div class="crypto-list" id="cryptoList" aria-label="Daftar cryptocurrency"></div>
+    </section>
+  </main>
+
+  <template id="cryptoRowTemplate">
+    <article class="crypto-row">
+      <div class="rank-cell">
+        <span class="label">Rank</span>
+        <span class="rank"></span>
+      </div>
+      <div class="coin-cell">
+        <span class="label coin-name"></span>
+        <span class="symbol"></span>
+      </div>
+      <div class="price-cell">
+        <span class="label">USD</span>
+        <span class="price"></span>
+      </div>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
